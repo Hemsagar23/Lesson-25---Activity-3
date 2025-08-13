@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Random Numbers with While Loop</title>
+</head>
+
+<body>
+    <h2>Random Numbers</h2>
+    <p id="output"></p>
+
+    <script>
+        let count = 0; // counter variable
+        let result = ""; // to store numbers
+
+        while (count < 10) {  // loop until 10 numbers are generated
+            let randomNum = Math.floor(Math.random() * 100) + 1; // random number 1-100
+            result += randomNum + " ";
+            count++;
+        }
+
+        document.getElementById("output").textContent = result;
+    </script>
+</body>
+
+</html>
